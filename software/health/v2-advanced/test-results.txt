@@ -1,0 +1,48 @@
+test_at_disabled (test_advanced.Advanced.test_at_disabled) ... ok
+test_at_variants (test_advanced.Advanced.test_at_variants) ... ok
+test_bound_ping (test_advanced.Advanced.test_bound_ping) ... ok
+test_debounce_distinct_samples (test_advanced.Advanced.test_debounce_distinct_samples) ... ok
+test_iw_privacy (test_advanced.Advanced.test_iw_privacy) ... ok
+test_metrics_numeric_only (test_advanced.Advanced.test_metrics_numeric_only) ... ok
+test_mount_rejected (test_advanced.Advanced.test_mount_rejected) ... ok
+test_no_probe_default (test_advanced.Advanced.test_no_probe_default) ... ok
+test_no_route_no_ping (test_advanced.Advanced.test_no_route_no_ping) ... ok
+test_notification_secrets_not_rpc (test_advanced.Advanced.test_notification_secrets_not_rpc) ... ok
+test_notifications_disabled (test_advanced.Advanced.test_notifications_disabled) ... ok
+test_oled_both_hook_orders (test_advanced.Advanced.test_oled_both_hook_orders) ... ok
+test_persistent_mock_directory (test_advanced.Advanced.test_persistent_mock_directory) ... ok
+test_ping_busybox (test_advanced.Advanced.test_ping_busybox) ... ok
+test_private_modes (test_advanced.Advanced.test_private_modes) ... ok
+test_shared_device (test_advanced.Advanced.test_shared_device) ... ok
+test_validate (test_advanced.Advanced.test_validate) ... ok
+test_wan_probe_partial (test_advanced.Advanced.test_wan_probe_partial) ... ok
+test_alarm_debounce_and_recovery (test_core.Core.test_alarm_debounce_and_recovery) ... ok
+test_bridge_payload (test_core.Core.test_bridge_payload) ... ok
+test_bridge_transform (test_core.Core.test_bridge_transform) ... ok
+test_cpu_delta_and_reset (test_core.Core.test_cpu_delta_and_reset) ... ok
+test_ddm (test_core.Core.test_ddm) ... ok
+test_fan_missing_only_when_expected (test_core.Core.test_fan_missing_only_when_expected) ... ok
+test_fan_timestamp (test_core.Core.test_fan_timestamp) ... ok
+test_history (test_core.Core.test_history) ... ok
+test_history_values_no_fake (test_core.Core.test_history_values_no_fake) ... ok
+test_interface (test_core.Core.test_interface) ... ok
+test_memory (test_core.Core.test_memory) ... ok
+test_mm (test_core.Core.test_mm) ... ok
+test_modem_bridge (test_core.Core.test_modem_bridge) ... ok
+test_net_delta (test_core.Core.test_net_delta) ... ok
+test_no_direct_qmi (test_core.Core.test_no_direct_qmi) ... ok
+test_rpc_history_with_session (test_core.Core.test_rpc_history_with_session) ... ok
+test_rpc_session_and_denied (test_core.Core.test_rpc_session_and_denied) ... ok
+test_rpc_stale_status (test_core.Core.test_rpc_stale_status) ... ok
+test_thermal (test_core.Core.test_thermal) ... ok
+test_validate (test_core.Core.test_validate) ... ok
+test_vpn_privacy (test_core.Core.test_vpn_privacy) ... ok
+test_wan_down (test_core.Core.test_wan_down) ... ok
+test_wifi (test_core.Core.test_wifi) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.042s
+
+OK
+LuCI mock: 8 sezioni, polling, grafico storico e salvataggio impostazioni OK
+Smoke test Linux isolato: snapshot, storico RAM e metriche Prometheus OK; nessun dispositivo reale o rete del router testato.

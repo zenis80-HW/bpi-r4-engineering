@@ -1,0 +1,8 @@
+{
+  "admin/status/bpi-health": {
+    "title": "BPI-R4 Health Monitor",
+    "order": 85,
+    "action": { "type": "view", "path": "bpi-health/dashboard" },
+    "depends": { "acl": [ "luci-app-bpi-health" ] }
+  }
+}

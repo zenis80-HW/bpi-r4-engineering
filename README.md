@@ -23,3 +23,5 @@ The tags represent this import history, not the original authorship dates.
 - [OLED standalone RPC hotfix](software/oled/rpc-hotfix/README.md) — tag `oled/rpc-hotfix`.
 
 - [Health Monitor v1](software/health/v1/README.md) — tag `health/v1`.
+
+- [Health Monitor v2 Advanced](software/health/v2-advanced/README.md) — tag `health/v2-advanced`.

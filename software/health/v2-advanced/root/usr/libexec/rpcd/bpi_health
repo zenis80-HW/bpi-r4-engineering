@@ -1,0 +1,54 @@
+#!/usr/bin/python3
+import sys,json,time,fcntl
+sys.path.insert(0,'/usr/local/bin')
+import bpi_health_core as h
+import bpi_health_advanced as adv
+
+def respond(v):print(json.dumps(v,ensure_ascii=False,allow_nan=False,separators=(',',':')))
+def args_read():
+    raw=sys.stdin.read(65537)
+    if len(raw)>65536:raise ValueError('Richiesta troppo grande')
+    a=json.loads(raw or '{}')
+    if not isinstance(a,dict):raise ValueError('Argomenti non validi')
+    # uhttpd supplies authenticated session metadata; authorization is enforced by ACL.
+    if 'ubus_rpc_session' in a:
+        if not isinstance(a['ubus_rpc_session'],str):raise ValueError('Metadati sessione non validi')
+        del a['ubus_rpc_session']
+    return a
+def get_status():
+    h.secure_run()
+    s=h.fresh(h.STATUS,35)
+    return dict(ok=True,fresh=bool(s),data=s or {})
+def get_events():
+    h.secure_run()
+    try:
+        x=h.read_json(h.EVENTS,65536)
+        return x[:120] if isinstance(x,list) else []
+    except (OSError,ValueError):return []
+def save(value):
+    c=h.validate(value)
+    with open('/var/lock/bpi-health-config.lock','a') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX);h.atomic_json(h.CONFIG,c)
+    return dict(ok=True)
+def main(argv):
+    if argv==['list']:respond({'status':{},'get_config':{},'events':{},'history':{'hours':0,'series':''},'set_config':{'config':''},'get_advanced':{},'set_advanced':{'config':''}});return
+    if len(argv)!=2 or argv[0]!='call':raise ValueError('Richiesta non valida')
+    method=argv[1]
+    if method=='status':respond(get_status());return
+    if method=='get_config':respond(dict(ok=True,config=h.config()));return
+    if method=='events':respond(dict(ok=True,events=get_events()));return
+    if method=='get_advanced':respond(dict(ok=True,config=adv.config()));return
+    a=args_read()
+    if method=='history' and set(a)=={'hours','series'} and isinstance(a['series'],str):
+        h.secure_run();keys=json.loads(a['series']);fn=adv.long_history if a['hours'] in (168,720) else h.history;respond(dict(ok=True,**fn(a['hours'],keys)));return
+    if method=='set_config' and set(a)=={'config'} and isinstance(a['config'],str):
+        respond(save(json.loads(a['config'])));return
+    if method=='set_advanced' and set(a)=={'config'} and isinstance(a['config'],str):
+        c=adv.validate(json.loads(a['config']))
+        with open('/var/lock/bpi-health-config.lock','a') as lock:
+            fcntl.flock(lock,fcntl.LOCK_EX);h.atomic_json(adv.CONFIG,c)
+        respond(dict(ok=True));return
+    raise ValueError('Metodo o argomenti non consentiti')
+if __name__=='__main__':
+    try:main(sys.argv[1:])
+    except Exception as e:respond(dict(ok=False,error=str(e)[:160]))
