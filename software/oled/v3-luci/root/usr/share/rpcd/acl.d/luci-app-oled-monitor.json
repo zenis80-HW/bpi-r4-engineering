@@ -1,0 +1,7 @@
+{
+  "luci-app-oled-monitor": {
+    "description": "OLED Monitor: stato e gestione",
+    "read": { "ubus": { "oled_luci": ["status", "get_config"] } },
+    "write": { "ubus": { "oled_luci": ["set_config", "service"] } }
+  }
+}

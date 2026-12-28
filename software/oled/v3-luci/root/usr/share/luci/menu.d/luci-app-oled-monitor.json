@@ -1,0 +1,8 @@
+{
+  "admin/services/oled-monitor": {
+    "title": "OLED Monitor",
+    "order": 56,
+    "action": { "type": "view", "path": "oled/control" },
+    "depends": { "acl": [ "luci-app-oled-monitor" ] }
+  }
+}

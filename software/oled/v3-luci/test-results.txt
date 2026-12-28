@@ -1,0 +1,28 @@
+test_custom_source_preserved (test_control.ControlTests.test_custom_source_preserved) ... ok
+test_display_on_off (test_control.ControlTests.test_display_on_off) ... ok
+test_dom (test_control.ControlTests.test_dom) ... ok
+test_fan (test_control.ControlTests.test_fan) ... ok
+test_live_loop_console (test_control.ControlTests.test_live_loop_console) ... ok
+test_order_filter (test_control.ControlTests.test_order_filter) ... ok
+test_patch_legacy_and_ocserv (test_control.ControlTests.test_patch_legacy_and_ocserv) ... ok
+test_pin_and_alarm (test_control.ControlTests.test_pin_and_alarm) ... ok
+test_pin_fallback_and_empty (test_control.ControlTests.test_pin_fallback_and_empty) ... ok
+test_reload_and_invalid (test_control.ControlTests.test_reload_and_invalid) ... ok
+test_rotation (test_control.ControlTests.test_rotation) ... ok
+test_rpc_config_with_session (test_control.ControlTests.test_rpc_config_with_session) ... ok
+test_rpc_service_with_session (test_control.ControlTests.test_rpc_service_with_session) ... ok
+test_rpc_unknown_arguments_still_denied (test_control.ControlTests.test_rpc_unknown_arguments_still_denied) ... ok
+test_status (test_control.ControlTests.test_status) ... ok
+test_validation (test_control.ControlTests.test_validation) ... ok
+test_inventory (test_original.TestMonitor.test_inventory) ... ok
+test_ip (test_original.TestMonitor.test_ip) ... ok
+test_optics (test_original.TestMonitor.test_optics) ... ok
+test_pages (test_original.TestMonitor.test_pages) ... ok
+test_unicode_optional (test_original.TestMonitor.test_unicode_optional) ... ok
+test_vpn (test_original.TestMonitor.test_vpn) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.131s
+
+OK
+LuCI mock: render, polling, pagina successiva e riprendi rotazione OK

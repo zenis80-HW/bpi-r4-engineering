@@ -1,0 +1,52 @@
+#!/usr/bin/python3
+import sys, json, os, time, subprocess, fcntl
+sys.path.insert(0,'/usr/local/bin')
+import oled_control as ctrl
+
+def respond(v):print(json.dumps(v,ensure_ascii=False,allow_nan=False))
+def status():
+    try:
+        ctrl.secure_runtime()
+        d=ctrl.read_json(ctrl.STATUS,65536)
+        if not isinstance(d,dict):raise ValueError('Stato non valido')
+        age=time.time()-d['timestamp']
+        refresh=d.get('refresh_seconds',1)
+        if not ctrl.numeric(refresh,1,10):refresh=1
+        if not -2<=age<=max(15,3*refresh):
+            return {'ok':True,'fresh':False}
+        frame=d.get('frame','')
+        if not isinstance(frame,str) or len(frame)!=2048 or any(c not in '0123456789abcdef' for c in frame):raise ValueError('Frame non valido')
+        return dict(ok=True,fresh=True,data=d)
+    except (OSError,ValueError,TypeError,KeyError):return {'ok':True,'fresh':False}
+def config():
+    return ctrl.validate(ctrl.read_json(ctrl.CONFIG,16384))
+def save(value):
+    v=ctrl.validate(value)
+    with open('/var/lock/oled-luci-config.lock','a') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX);ctrl.atomic_json(ctrl.CONFIG,v)
+    return {'ok':True}
+def main(argv):
+    if argv==['list']:
+        respond({'status':{},'get_config':{},'set_config':{'config':''},'service':{'action':''}});return
+    if len(argv)!=2 or argv[0]!='call':raise ValueError('Richiesta non valida')
+    method=argv[1]
+    if method=='status':respond(status());return
+    if method=='get_config':respond(dict(ok=True,config=config(),groups=ctrl.GROUPS));return
+    raw=sys.stdin.read(65537)
+    if len(raw)>65536:raise ValueError('Richiesta troppo grande')
+    args=json.loads(raw or '{}')
+    if not isinstance(args,dict):raise ValueError('Argomenti non validi')
+    # uhttpd supplies this authenticated session metadata automatically.
+    # rpcd/uhttpd continue enforcing ACLs; never use this field as authorization.
+    if 'ubus_rpc_session' in args:
+        if not isinstance(args['ubus_rpc_session'],str):raise ValueError('Metadati sessione non validi')
+        del args['ubus_rpc_session']
+    if method=='set_config' and set(args)=={'config'} and isinstance(args['config'],str):
+        respond(save(json.loads(args['config'])));return
+    if method=='service' and set(args)=={'action'} and args['action'] in ('start','restart','enable'):
+        out=subprocess.run(['/etc/init.d/oled-monitor',args['action']],capture_output=True,timeout=12)
+        respond({'ok':out.returncode==0,'error':None if out.returncode==0 else 'Comando servizio non riuscito'});return
+    raise ValueError('Metodo o argomenti non consentiti')
+if __name__=='__main__':
+    try:main(sys.argv[1:])
+    except Exception as e:respond({'ok':False,'error':str(e)[:200]})
