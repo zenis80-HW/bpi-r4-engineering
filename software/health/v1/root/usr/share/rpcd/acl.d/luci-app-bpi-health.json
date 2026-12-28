@@ -1,0 +1,7 @@
+{
+  "luci-app-bpi-health": {
+    "description": "BPI-R4 Health Monitor",
+    "read": { "ubus": { "bpi_health": ["status","get_config","events","history"] } },
+    "write": { "ubus": { "bpi_health": ["set_config"] } }
+  }
+}

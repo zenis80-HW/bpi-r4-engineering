@@ -1,0 +1,29 @@
+test_alarm_debounce_and_recovery (test_core.Core.test_alarm_debounce_and_recovery) ... ok
+test_bridge_payload (test_core.Core.test_bridge_payload) ... ok
+test_bridge_transform (test_core.Core.test_bridge_transform) ... ok
+test_cpu_delta_and_reset (test_core.Core.test_cpu_delta_and_reset) ... ok
+test_ddm (test_core.Core.test_ddm) ... ok
+test_fan_missing_only_when_expected (test_core.Core.test_fan_missing_only_when_expected) ... ok
+test_fan_timestamp (test_core.Core.test_fan_timestamp) ... ok
+test_history (test_core.Core.test_history) ... ok
+test_history_values_no_fake (test_core.Core.test_history_values_no_fake) ... ok
+test_interface (test_core.Core.test_interface) ... ok
+test_memory (test_core.Core.test_memory) ... ok
+test_mm (test_core.Core.test_mm) ... ok
+test_modem_bridge (test_core.Core.test_modem_bridge) ... ok
+test_net_delta (test_core.Core.test_net_delta) ... ok
+test_no_direct_qmi (test_core.Core.test_no_direct_qmi) ... ok
+test_rpc_history_with_session (test_core.Core.test_rpc_history_with_session) ... ok
+test_rpc_session_and_denied (test_core.Core.test_rpc_session_and_denied) ... ok
+test_rpc_stale_status (test_core.Core.test_rpc_stale_status) ... ok
+test_thermal (test_core.Core.test_thermal) ... ok
+test_validate (test_core.Core.test_validate) ... ok
+test_vpn_privacy (test_core.Core.test_vpn_privacy) ... ok
+test_wan_down (test_core.Core.test_wan_down) ... ok
+test_wifi (test_core.Core.test_wifi) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.027s
+
+OK
+LuCI mock: 7 sezioni, polling, grafico storico e salvataggio impostazioni OK
