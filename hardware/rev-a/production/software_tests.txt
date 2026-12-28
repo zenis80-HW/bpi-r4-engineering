@@ -1,0 +1,9 @@
+test_config (test_fanr4.Tests.test_config) ... ok
+test_curve (test_fanr4.Tests.test_curve) ... ok
+test_scaling (test_fanr4.Tests.test_scaling) ... ok
+test_wrong_device (test_fanr4.Tests.test_wrong_device) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

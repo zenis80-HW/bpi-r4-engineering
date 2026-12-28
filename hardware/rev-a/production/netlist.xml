@@ -1,0 +1,1189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/workspace/scratch/0e202eaf69a8/FanR4/FanR4.kicad_sch</source>
+    <date>2026-12-27T10:33:31</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>R4 Dual PWM Fan Controller</title>
+        <company/>
+        <rev>A</rev>
+        <date>2026-12-27</date>
+        <source>FanR4.kicad_sch</source>
+        <comment number="1" value="EMC2302-1 | I2C 0x2E | 12V"/>
+        <comment number="2" value="Prototipo - protezione e watchdog"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100uF 35V</value>
+      <footprint>Capacitor_SMD:CP_Elec_8x10.5</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:CP_Elec_8x10.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="C1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>854f71e3-e447-4ce2-9288-904b7b91b27a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1uF 50V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="C2" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8271e0c1-5a07-432d-ba74-2bb8b1efb6f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10uF 16V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="C3" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a49f7a3a-8e4c-4f08-8041-2bf84724909a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="C4" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5777adb9-e3d0-4df5-8dd6-f5b535e5f546</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SMBJ13A</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="D1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93f04de1-b0a4-45cf-8d5f-1853b6e06095</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>PTC 1.5A</value>
+      <footprint>Fuse:Fuse_2920_7451Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_2920_7451Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="F1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>87df85d3-d634-44b4-8f47-55679252afb7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F2">
+      <value>PTC 1.5A</value>
+      <footprint>Fuse:Fuse_2920_7451Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_2920_7451Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="F2" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>911aa3f2-f4eb-403b-8753-a21796e38dfd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="H1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40bd51c3-8936-4860-a9ce-9348e95410c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="H2" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f9d5ac0-1da1-4c28-95d8-c4752ac37473</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="H3" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45f18e22-04d0-48bd-9ba7-9d08feb275a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="H4" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b9536b6-114a-4ec1-ba9b-585fa5224def</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>12V IN</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="J1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90cf34dd-2e01-4a66-8708-3c9188831304</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>FAN1</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="J2" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17be91df-23c9-45ba-93b3-d992d8814108</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>FAN2</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="J3" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf08a7ad-c09e-4b28-9682-295c1aedb172</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>BPI I2C</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="J4" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>025811a4-2ff6-4519-9e52-d0d2588590a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO4407A</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="Q1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ece60bea-cff7-4aa1-a979-f7b5d4e5ca65</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="R1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a81e2e7b-6b2d-42a3-b262-77739316261a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="R2" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>595a2160-e1d2-43d1-9bda-10251860626e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="R3" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1502024f-1908-4c99-8a49-1513110f57eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="R4" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb052601-863b-48db-8759-c10ee84f0f36</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="R5" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d6d9b49-78ac-4429-9ecc-11c204757c6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="TP1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d9a8242-e197-4bb5-9669-cfdf2e5e20bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>3V3</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="TP2" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06f5cf15-6593-4e84-b085-8178b0a1297a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>ALERT</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="TP3" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da7d967f-8e34-4bbc-8894-253e2fb89886</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>PWM1</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="TP4" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f79c0ef4-3b38-4a38-ae94-949fbd9c036e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>PWM2</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="TP5" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a7e7734-f37b-4e90-ada1-720a68b77bc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>TACH1</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="TP6" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>032c402a-955f-4465-9719-ee90626f5c2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>TACH2</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="TP7" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a92fcbe4-4aae-41c4-9b31-c6864c5a6f4d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>EMC2302-1-AIZL-TR</value>
+      <footprint>Package_SO:MSOP-10_3x3mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="U1" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a67828e-4b1f-4a9a-944d-ac40008f574e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS7B6933QDBVRQ1</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FanR4" part="U2" description=""/>
+      <property name="Sheetname" value="FanR4"/>
+      <property name="Sheetfile" value="FanR4.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1475cb59-f2f4-46b7-8a2e-bf00d8242138</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="FanR4" part="C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C1</field>
+        <field name="Footprint">Capacitor_SMD:CP_Elec_8x10.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C2</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C3</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="C4">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C4</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="D1">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D1</field>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="F1">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">F1</field>
+        <field name="Footprint">Fuse:Fuse_2920_7451Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="F2">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">F2</field>
+        <field name="Footprint">Fuse:Fuse_2920_7451Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="H1">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">H1</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="FanR4" part="H2">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">H2</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="FanR4" part="H3">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">H3</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="FanR4" part="H4">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">H4</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="FanR4" part="J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J1</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J2</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="+12V" type="passive"/>
+        <pin num="3" name="TACH" type="passive"/>
+        <pin num="4" name="PWM" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="+12V" type="passive"/>
+        <pin num="3" name="TACH" type="passive"/>
+        <pin num="4" name="PWM" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="J4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J4</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3_BPI" type="passive"/>
+        <pin num="2" name="SDA" type="passive"/>
+        <pin num="3" name="SCL" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q1</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="S" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+        <pin num="4" name="G" type="passive"/>
+        <pin num="5" name="D" type="passive"/>
+        <pin num="6" name="D" type="passive"/>
+        <pin num="7" name="D" type="passive"/>
+        <pin num="8" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R1</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="R2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R2</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="R3">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R3</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="R4">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R4</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="R5">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R5</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="TP1">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP1</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="TP2">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP2</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="TP3">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP3</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="TP4">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP4</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="TP5">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP5</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="TP6">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP6</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="TP7">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TP7</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U1</field>
+        <field name="Footprint">Package_SO:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SMDATA" type="bidirectional"/>
+        <pin num="2" name="SMCLK" type="input"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="PWM1" type="open_collector"/>
+        <pin num="6" name="TACH1" type="input"/>
+        <pin num="7" name="PWM2" type="open_collector"/>
+        <pin num="8" name="TACH2" type="input"/>
+        <pin num="9" name="CLK" type="input"/>
+        <pin num="10" name="ALERT#" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="FanR4" part="U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">U2</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="NC" type="no_connect"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="FanR4">
+      <uri>${KIPRJMOD}/FanR4.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+      <node ref="U2" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="2" name="/12V" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="F2" pin="1" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="IN_1" pintype="power_in"/>
+    </net>
+    <net code="3" name="/12V_F1" class="Default">
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="+12V_2" pintype="passive"/>
+    </net>
+    <net code="4" name="/12V_F2" class="Default">
+      <node ref="F2" pin="2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="+12V_2" pintype="passive"/>
+    </net>
+    <net code="5" name="/ALERT" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="ALERT#_10" pintype="open_collector"/>
+    </net>
+    <net code="6" name="/BPI_3V3" class="Default">
+      <node ref="J4" pin="1" pinfunction="3V3_BPI_1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="Q1" pin="4" pinfunction="G_4" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U1" pin="9" pinfunction="CLK_9" pintype="input"/>
+      <node ref="U2" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="GND_4" pintype="power_in"/>
+    </net>
+    <net code="8" name="/PWM1" class="Default">
+      <node ref="J2" pin="4" pinfunction="PWM_4" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="PWM1_5" pintype="open_collector"/>
+    </net>
+    <net code="9" name="/PWM2" class="Default">
+      <node ref="J3" pin="4" pinfunction="PWM_4" pintype="passive"/>
+      <node ref="TP5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="PWM2_7" pintype="open_collector"/>
+    </net>
+    <net code="10" name="/SCL" class="Default">
+      <node ref="J4" pin="3" pinfunction="SCL_3" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="SMCLK_2" pintype="input"/>
+    </net>
+    <net code="11" name="/SDA" class="Default">
+      <node ref="J4" pin="2" pinfunction="SDA_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="SMDATA_1" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/TACH1" class="Default">
+      <node ref="J2" pin="3" pinfunction="TACH_3" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="TACH1_6" pintype="input"/>
+    </net>
+    <net code="13" name="/TACH2" class="Default">
+      <node ref="J3" pin="3" pinfunction="TACH_3" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="TP7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="TACH2_8" pintype="input"/>
+    </net>
+    <net code="14" name="/VIN" class="Default">
+      <node ref="J1" pin="1" pinfunction="+12V_1" pintype="passive"/>
+      <node ref="Q1" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="Q1" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="Q1" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="Q1" pin="8" pinfunction="D_8" pintype="passive"/>
+    </net>
+    <net code="15" name="unconnected-(U2-NC-Pad2)" class="Default">
+      <node ref="U2" pin="2" pinfunction="NC_2" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

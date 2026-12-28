@@ -1,0 +1,1 @@
+PASS: all 67 connected schematic pins match PCB pads, 14 named nets; U2 pin 2 deliberately NC.
