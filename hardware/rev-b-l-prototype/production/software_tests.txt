@@ -1,0 +1,12 @@
+test_config (test_fanr4.Tests.test_config) ... ok
+test_curve (test_fanr4.Tests.test_curve) ... ok
+test_external_independent_and_failsafe (test_fanr4.Tests.test_external_independent_and_failsafe) ... ok
+test_scaling (test_fanr4.Tests.test_scaling) ... ok
+test_tmp117_identity (test_fanr4.Tests.test_tmp117_identity) ... ok
+test_tmp117_signed_endianness (test_fanr4.Tests.test_tmp117_signed_endianness) ... ok
+test_wrong_device (test_fanr4.Tests.test_wrong_device) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

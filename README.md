@@ -9,3 +9,5 @@ The tags represent this import history, not the original authorship dates.
 - [FanR4 Rev B schematic](hardware/rev-b-schematic/README.md) — tag `hardware/rev-b-schematic`.
 
 - [FanR4 Rev B-L](hardware/rev-b-l/README.md) — tag `hardware/rev-b-l`.
+
+- [FanR4 Rev B-L prototype](hardware/rev-b-l-prototype/README.md) — tag `hardware/rev-b-l-prototype`.
