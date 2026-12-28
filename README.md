@@ -13,3 +13,5 @@ The tags represent this import history, not the original authorship dates.
 - [FanR4 Rev B-L prototype](hardware/rev-b-l-prototype/README.md) — tag `hardware/rev-b-l-prototype`.
 
 - [FanR4 Rev C](hardware/rev-c/README.md) — tag `hardware/rev-c`.
+
+- [OLED v3 base](software/oled/v3/README.md) — tag `oled/v3`.

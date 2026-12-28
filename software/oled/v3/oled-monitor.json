@@ -1,0 +1,31 @@
+{
+  "i2c_bus": "auto",
+  "address": "0x3c",
+  "contrast": 48,
+  "flip": false,
+  "page_seconds": 5,
+  "refresh_seconds": 1,
+  "inventory_seconds": 5,
+  "signal_seconds": 15,
+  "thermal_zone": "auto",
+  "modem_backend": "auto",
+  "modem_id": "auto",
+  "modem_interface": "",
+  "qmi_device": "",
+  "operator_override": "",
+  "wwan_interface": "auto",
+  "wwan_device": "",
+  "disk_paths": [],
+  "vpn_status_files": {},
+  "vpn_status_max_age": 180,
+  "vpn_management_sockets": {},
+  "wan_interfaces": [],
+  "wan_zones": [
+    "wan"
+  ],
+  "optical_devices": {},
+  "public_ip_enabled": true,
+  "public_ip_url": "https://api.ipify.org",
+  "public_ip_seconds": 300,
+  "optical_seconds": 30
+}
