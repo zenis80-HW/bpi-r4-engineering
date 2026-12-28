@@ -15,3 +15,5 @@ The tags represent this import history, not the original authorship dates.
 - [FanR4 Rev C](hardware/rev-c/README.md) — tag `hardware/rev-c`.
 
 - [OLED v3 base](software/oled/v3/README.md) — tag `oled/v3`.
+
+- [OLED v3 ocserv addon](software/oled/ocserv-addon/README.md) — tag `oled/ocserv-addon`.
