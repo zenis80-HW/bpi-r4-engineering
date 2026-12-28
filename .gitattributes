@@ -1,0 +1,15 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.init text eol=lf
+*.csv text
+*.kicad_pcb text
+*.kicad_sch text
+*.kicad_pro text
+*.kicad_sym text
+*.pdf binary
+*.png binary
+*.xlsx binary
+*.zip binary
