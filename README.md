@@ -19,3 +19,5 @@ The tags represent this import history, not the original authorship dates.
 - [OLED v3 ocserv addon](software/oled/ocserv-addon/README.md) — tag `oled/ocserv-addon`.
 
 - [OLED v3 LuCI corrected RPC release](software/oled/v3-luci/README.md) — tag `oled/v3-luci-rpcfix`.
+
+- [OLED standalone RPC hotfix](software/oled/rpc-hotfix/README.md) — tag `oled/rpc-hotfix`.
