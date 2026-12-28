@@ -1,0 +1,7 @@
+{
+  "luci-app-fanr4": {
+    "description": "FanR4: stato e gestione ventole",
+    "read": { "ubus": { "fanr4": [ "status", "get_config" ] } },
+    "write": { "ubus": { "fanr4": [ "set_config", "service" ] } }
+  }
+}

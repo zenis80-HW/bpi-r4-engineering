@@ -1,0 +1,62 @@
+{
+  "bus": 1,
+  "thermal_path": "/sys/class/thermal/thermal_zone0/temp",
+  "interval": 1,
+  "emergency_c": 80,
+  "min_rpm": 500,
+  "curve1": [
+    [
+      35,
+      35
+    ],
+    [
+      45,
+      45
+    ],
+    [
+      55,
+      65
+    ],
+    [
+      65,
+      85
+    ],
+    [
+      75,
+      100
+    ]
+  ],
+  "curve2": [
+    [
+      35,
+      30
+    ],
+    [
+      45,
+      40
+    ],
+    [
+      55,
+      60
+    ],
+    [
+      65,
+      80
+    ],
+    [
+      75,
+      100
+    ]
+  ],
+  "status_file": "/tmp/fanr4-status.json",
+  "adc_enabled": true,
+  "ntc_offsets_c": [
+    0,
+    0
+  ],
+  "mode": "auto",
+  "manual_pwm": [
+    100,
+    100
+  ]
+}

@@ -1,0 +1,60 @@
+#!/usr/bin/python3
+"""Single-purpose rpcd helper: reads status, validates and atomically saves settings."""
+import json,sys,os,time,subprocess,tempfile,fcntl
+from pathlib import Path
+sys.path.insert(0,'/usr/sbin')
+from fanr4_config import normalize_control,DEFAULTS
+CONFIG=Path('/etc/fanr4.json')
+STATUS=Path('/tmp/fanr4-status.json')
+SERVICE='/etc/init.d/fanr4'
+def respond(value):print(json.dumps(value,ensure_ascii=False,allow_nan=False))
+def read_config():
+    d=json.loads(CONFIG.read_text())
+    if not isinstance(d,dict):raise ValueError('Configurazione non valida')
+    return d
+def write_control(patch):
+    if not isinstance(patch,dict) or set(patch)!=set(DEFAULTS):
+        raise ValueError('Campi configurazione non validi')
+    control=normalize_control(patch)
+    with open('/var/lock/fanr4-config.lock','a') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        c=read_config();c.update(control)
+        fd,name=tempfile.mkstemp(prefix='.fanr4-',dir=str(CONFIG.parent))
+        try:
+            with os.fdopen(fd,'w') as f:
+                json.dump(c,f,indent=2,allow_nan=False);f.write('\n');f.flush();os.fsync(f.fileno())
+            os.chmod(name,0o600);os.replace(name,CONFIG)
+        finally:
+            if os.path.exists(name):os.unlink(name)
+    return {'ok':True}
+def status():
+    try:
+        s=json.loads(STATUS.read_text())
+        age=max(0,int(time.time())-int(s.get('timestamp',0)))
+        fields=('temperature_c','external_temperatures_c','rpm','pwm_percent','warning','connected','mode','adc_enabled','timestamp')
+        return {'ok':True,'fresh':age<=5,'age':age,'data':{k:s.get(k) for k in fields}}
+    except (OSError,ValueError,TypeError,AttributeError):
+        return {'ok':True,'fresh':False,'age':None,'data':{}}
+def main(argv):
+    if argv==['list']:
+        respond({'status':{},'get_config':{},'set_config':{'config':''},'service':{'action':''}});return
+    if len(argv)!=2 or argv[0]!='call':
+        respond({'ok':False,'error':'Richiesta non valida'});return
+    method=argv[1]
+    if method=='status':respond(status());return
+    if method=='get_config':respond({'ok':True,'config':normalize_control(read_config())});return
+    data=sys.stdin.read(65537)
+    if len(data)>65536:raise ValueError('Richiesta troppo grande')
+    arg=json.loads(data or '{}')
+    if method=='set_config':
+        if set(arg)!={'config'} or not isinstance(arg['config'],str):raise ValueError('Formato configurazione')
+        respond(write_control(json.loads(arg['config'])));return
+    if method=='service':
+        action=arg.get('action')
+        if action not in ('start','restart','enable'):raise ValueError('Azione non consentita')
+        res=subprocess.run([SERVICE,action],capture_output=True,timeout=10)
+        respond({'ok':res.returncode==0,'error':None if res.returncode==0 else 'Comando servizio non riuscito'});return
+    respond({'ok':False,'error':'Metodo non valido'})
+if __name__=='__main__':
+    try:main(sys.argv[1:])
+    except Exception as e:respond({'ok':False,'error':str(e)[:250]})

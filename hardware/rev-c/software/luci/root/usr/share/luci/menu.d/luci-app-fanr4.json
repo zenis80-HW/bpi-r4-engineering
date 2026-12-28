@@ -1,0 +1,8 @@
+{
+  "admin/services/fanr4": {
+    "title": "FanR4",
+    "order": 55,
+    "action": { "type": "view", "path": "fanr4/control" },
+    "depends": { "acl": [ "luci-app-fanr4" ] }
+  }
+}

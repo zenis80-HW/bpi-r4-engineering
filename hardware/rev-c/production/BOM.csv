@@ -1,0 +1,44 @@
+Ref,Value,Footprint,Manufacturer PN / specification,Qty,Mount
+C1,100uF 35V,Capacitor_SMD:CP_Elec_8x10.5,100uF 35V low ESR 8mm SMD,1,Top SMD
+C2,1uF 50V,Capacitor_SMD:C_0805_2012Metric,Murata GRM21BR71H105KA12L,1,Top SMD
+C3,10uF 16V,Capacitor_SMD:C_1206_3216Metric,10uF 16V X7R 1206,1,Top SMD
+C4,100nF,Capacitor_SMD:C_0805_2012Metric,100nF 16V X7R 0805,1,Top SMD
+C5,100nF,Capacitor_SMD:C_0805_2012Metric,100nF 16V X7R 0805,1,Top SMD
+C6,100nF,Capacitor_SMD:C_0805_2012Metric,100nF 16V X7R 0805,1,Top SMD
+C7,100nF,Capacitor_SMD:C_0805_2012Metric,100nF 16V X7R 0805,1,Top SMD
+D1,SMBJ13A,Diode_SMD:D_SMB,SMBJ13A,1,Top SMD
+F1,PTC 1.5A,Fuse:Fuse_2920_7451Metric,Littelfuse 2920L150DR,1,Top SMD
+F2,PTC 1.5A,Fuse:Fuse_2920_7451Metric,Littelfuse 2920L150DR,1,Top SMD
+H1,M3,MountingHole:MountingHole_3.2mm_M3,NPTH 3.2mm,0,Not populated
+H2,M3,MountingHole:MountingHole_3.2mm_M3,NPTH 3.2mm,0,Not populated
+J1,12V IN,Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,"JST S2B-XH-A (LF)(SN), housing XHP-2",1,Top THT
+J2,FAN1,Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal,"JST S4B-XH-A (LF)(SN), housing XHP-4",1,Top THT
+J3,FAN2,Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal,"JST S4B-XH-A (LF)(SN), housing XHP-4",1,Top THT
+J4,OLED I2C,Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal,"JST S4B-PH-K (LF)(SN), housing PHR-4",1,Top THT
+J5,AUX I2C,Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal,"JST S4B-PH-K (LF)(SN), housing PHR-4",1,Top THT
+J6,NTC1 10K,Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,"JST S2B-PH-K (LF)(SN), housing PHR-2",1,Top THT
+J7,BPI-R4 CON2,Connector_PinSocket_2.54mm:PinSocket_2x13_P2.54mm_Vertical,"Socket femmina 2x13 passo 2,54 mm, THT, verticale, lato B; altezza da verificare",1,Bottom THT
+J8,SPI1 3V3,Connector_JST:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal,"JST S6B-PH-K (LF)(SN), housing PHR-6",1,Top THT
+J9,DIGITAL IO 3V3,Connector_JST:JST_PH_S8B-PH-K_1x08_P2.00mm_Horizontal,"JST S8B-PH-K (LF)(SN), housing PHR-8",1,Top THT
+J10,NTC2 10K,Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,"JST S2B-PH-K (LF)(SN), housing PHR-2",1,Top THT
+Q1,AO4407A,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,AO4407A,1,Top SMD
+R1,10k,Resistor_SMD:R_0805_2012Metric,Yageo RC0805FR-0710KL,1,Top SMD
+R2,10k,Resistor_SMD:R_0805_2012Metric,Yageo RC0805FR-0710KL,1,Top SMD
+R3,10k,Resistor_SMD:R_0805_2012Metric,Yageo RC0805FR-0710KL,1,Top SMD
+R4,10k,Resistor_SMD:R_0805_2012Metric,Yageo RC0805FR-0710KL,1,Top SMD
+R5,10k,Resistor_SMD:R_0805_2012Metric,Yageo RC0805FR-0710KL,1,Top SMD
+R6,10k 0.1%,Resistor_SMD:R_0805_2012Metric,10k 0.1% 25ppm/K thin film 0805,1,Top SMD
+R7,10k 0.1%,Resistor_SMD:R_0805_2012Metric,10k 0.1% 25ppm/K thin film 0805,1,Top SMD
+R8,1k,Resistor_SMD:R_0805_2012Metric,1k 1% 0805,1,Top SMD
+R9,1k,Resistor_SMD:R_0805_2012Metric,1k 1% 0805,1,Top SMD
+TP1,GND,TestPoint:TestPoint_Pad_D1.5mm,PCB test pad,0,Not populated
+TP2,3V3,TestPoint:TestPoint_Pad_D1.5mm,PCB test pad,0,Not populated
+TP3,ALERT,TestPoint:TestPoint_Pad_D1.5mm,PCB test pad,0,Not populated
+TP4,PWM1,TestPoint:TestPoint_Pad_D1.5mm,PCB test pad,0,Not populated
+TP5,PWM2,TestPoint:TestPoint_Pad_D1.5mm,PCB test pad,0,Not populated
+TP6,TACH1,TestPoint:TestPoint_Pad_D1.5mm,PCB test pad,0,Not populated
+TP7,TACH2,TestPoint:TestPoint_Pad_D1.5mm,PCB test pad,0,Not populated
+U1,EMC2302-1-AIZL-TR,Package_SO:MSOP-10_3x3mm_P0.5mm,EMC2302-1-AIZL-TR,1,Top SMD
+U2,TPS7B6933QDBVRQ1,Package_TO_SOT_SMD:SOT-23-5,TPS7B6933QDBVRQ1,1,Top SMD
+U3,ADS1115IDGSR,Package_SO:MSOP-10_3x3mm_P0.5mm,"TI ADS1115IDGSR, DGS VSSOP-10",1,Top SMD
+"EXT1,EXT2",NTC 10k,External Vishay Flex05,"Vishay NTCAFLEX05103GL, 10k +/-2%, Beta 3435K; pigtail custom",2,External

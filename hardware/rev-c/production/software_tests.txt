@@ -1,0 +1,17 @@
+test_adc_temperature_failsafe (test_fanr4.Tests.test_adc_temperature_failsafe) ... ok
+test_ads_config (test_fanr4.Tests.test_ads_config) ... ok
+test_config (test_fanr4.Tests.test_config) ... ok
+test_curve (test_fanr4.Tests.test_curve) ... ok
+test_external_independent_and_failsafe (test_fanr4.Tests.test_external_independent_and_failsafe) ... ok
+test_ntc_conversion (test_fanr4.Tests.test_ntc_conversion) ... ok
+test_scaling (test_fanr4.Tests.test_scaling) ... ok
+test_wrong_device (test_fanr4.Tests.test_wrong_device) ... ok
+test_rpc_reject_unknown_fields (test_luci.Tests.test_rpc_reject_unknown_fields) ... ok
+test_rpc_status (test_luci.Tests.test_rpc_status) ... ok
+test_validate (test_luci.Tests.test_validate) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
+LuCI mock: render, poll, save and 100% button OK
