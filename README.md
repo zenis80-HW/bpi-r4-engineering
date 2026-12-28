@@ -5,3 +5,5 @@ repository. Later commits add each release and the complete documentation.
 The tags represent this import history, not the original authorship dates.
 
 - [FanR4 Rev A](hardware/rev-a/README.md) — tag `hardware/rev-a`.
+
+- [FanR4 Rev B schematic](hardware/rev-b-schematic/README.md) — tag `hardware/rev-b-schematic`.
